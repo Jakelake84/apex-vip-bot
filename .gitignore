@@ -1,0 +1,5 @@
+bot.log
+error.log
+*.db
+sessions/
+.env

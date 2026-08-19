@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: apex-vip-bot
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DB_HOST
+        value: localhost
+      - key: DB_USER
+        value: fopwhczr_vip-panel
+      - key: DB_PASS
+        value: cUaa93t8kFyhXgqV3NYp
+      - key: DB_NAME
+        value: fopwhczr_vip-panel
+      - key: WEBHOOK_URL
+        value: https://apex-vip-bot.onrender.com/bot.php
+    healthCheckPath: /
